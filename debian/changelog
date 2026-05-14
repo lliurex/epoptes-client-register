@@ -1,0 +1,23 @@
+epoptes-client-register (1.3) noble; urgency=medium
+
+  * First Release in Noble 
+
+ -- Daniel Duran <daduve@gmail.com>  Thu, 14 May 2026 13:20:33 +0200
+
+epoptes-client-register (1.2) jammy; urgency=medium
+
+  * New nomenclature 
+
+ -- Daniel Duran <daduve@gmail.com>  Wed, 12 Feb 2025 19:48:26 +0100
+
+epoptes-client-register (1.1) jammy; urgency=medium
+
+  * New variable added & delete obsolete methods.
+
+ -- Daniel Duran <daduve@gmail.com>  Wed, 12 Feb 2025 19:17:00 +0100
+
+epoptes-client-register (1.0) jammy; urgency=high
+
+  * Initial release.
+
+ -- Daniel Duran Vecino <daduve@gmail.com>  Wed, 19 Feb 2023 09:46:16 +0200
